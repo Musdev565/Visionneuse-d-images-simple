@@ -1,0 +1,11 @@
+# Dossiers compilés
+build/
+dist/
+
+# Configuration utilisateur NetBeans
+nbproject/private/
+nbbuild/
+build.xml.data
+
+# Fichiers compilés Java génériques
+*.class
